@@ -1,0 +1,19 @@
+# Scribd Scout — FINGERPRINTS
+# Distinctive phrases that strongly indicate the document is YOUR material.
+# Each fingerprint found on a page adds a big chunk to the score (+5 each),
+# so these are your most reliable "this is really ours" signals.
+#
+# Good fingerprints:
+#   - Your brand name and website (already included).
+#   - Exact pattern titles.
+#   - Distinctive wording you use in EVERY pattern (e.g. a signature
+#     instruction phrase, a copyright line, a tagline).
+#   - A unique sentence from your instructions that a copier won't have changed.
+# One phrase per line. Lines starting with # are ignored.
+
+Funky Friends Factory
+funkyfriendsfactory.com
+www.funkyfriendsfactory.com
+# --- add distinctive wording from your patterns below (edit these) ---
+# Example: Pauline McArthur
+# Example: a signature line you print on every pattern

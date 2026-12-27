@@ -1,0 +1,9 @@
+# Scribd Scout — YOUR OWN / AUTHORISED ACCOUNTS
+# Scribd usernames that are yours or that you have authorised to post your work.
+# Any document uploaded by one of these is marked "OWN ACCOUNT" and never
+# flagged as an infringer. One username per line.
+#
+# (Use the username as it appears in the profile URL:
+#  https://www.scribd.com/user/12345678/THIS_PART )
+
+# funkyfriendsfactory

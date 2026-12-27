@@ -1,0 +1,4 @@
+.venv/
+output/
+session.json
+__pycache__/

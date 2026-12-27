@@ -1,0 +1,15 @@
+# Scribd Scout — SEARCH TERMS
+# One term per line. These are what the tool types into Scribd's search box.
+# Use your pattern/product names and your brand. Lines starting with # are ignored.
+#
+# Tips:
+#   - Add your most-pirated pattern names.
+#   - Include the brand itself to catch anything that credits you.
+#   - Keep terms specific; very generic words ("bunny pattern") return noise.
+
+Funky Friends Factory
+funkyfriendsfactory
+# --- your pattern names below (edit these) ---
+Bella Bunny
+Dinky Dinosaur
+Monty Monkey
